@@ -1,11 +1,16 @@
 import { action, createContext, createMemo, createSignal, latest, onSettled, ParentProps, useContext } from "solid-js";
 
-const AuthContext = createContext()
+type AuthContextType = {
+    user: () => any | null;
+    login: (email: string, password: string) => Promise<void>;
+    logout: () => Promise<void>;
+};
+
+const AuthContext = createContext<AuthContextType>()
 
 export function AuthProvider(props: ParentProps) {
     const session = createMemo(async () => {
         const response = await fetch("", { credentials: "include" });
-
         if (!response.ok) return null;
 
         const data = await response.json();

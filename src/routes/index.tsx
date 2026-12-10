@@ -1,29 +1,22 @@
 import { Title } from '@solidjs/meta';
-import Counter from '../components/Counter';
-import logo from '../logo.svg';
 
 export default function Home() {
   return (
-    <main class="px-4 py-12">
-      <Title>Home - Solid App</Title>
-      <img
-        src={logo}
-        class="pointer-events-none mx-auto h-[24vmin] animate-[spin_20s_linear_infinite]"
-        alt="Solid logo"
-      />
-      <h1 class="my-4 text-4xl font-bold">Hello Solid!</h1>
-      <Counter />
-      <p class="my-4">
-        Edit <code>src/routes/index.tsx</code> and save to reload.
-      </p>
-      <a
-        class="font-semibold text-sky-700 underline decoration-sky-400 decoration-2 underline-offset-4 transition-colors hover:text-sky-900 focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-600"
-        href="https://v2.solidjs.com/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Learn Solid
-      </a>
+    <main class="py-6">
+      <Title>首頁－教室借用系統</Title>
+      <div class="card bg-base-100 w-auto shadow-sm ml-30 mr-30">
+        <div class="card-body items-start text-left m-2">
+          <h2 class="card-title text-3xl mb-2">歡迎來到教室借用系統</h2>
+          <div class="content-start">
+            <p class="text-base">現在，您可以：</p>
+            <ul class="list-disc list-inside space-y-1 text-base-content">
+              <li class="text-base">直接點選右上角的<a href="/classrooms/">教室清單</a>一覽學校有哪些教室。</li>
+              <li class="text-base">用一般使用者身分登入，並進行預約教室、查詢教室當天借用狀況等作業</li>
+              <li class="text-base">用管理員身分登入，並進行管理教室、管理借用者、管理教室借用等作業</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </main>
   );
 }
