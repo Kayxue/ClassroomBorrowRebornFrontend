@@ -2,6 +2,7 @@ import { action, createContext, createMemo, createSignal, latest, onSettled, Par
 
 type AuthContextType = {
     user: () => any | null;
+    isAuthenticated: () => boolean;
     login: (email: string, password: string) => Promise<void>;
     logout: () => Promise<void>;
 };
@@ -25,7 +26,16 @@ export function AuthProvider(props: ParentProps) {
         console.log("w")
     })
 
-    return <AuthContext value={{ user: () => latest(session) ?? null, login, logout }}>{props.children}</AuthContext>
+    const user = () => session();
+
+    const isAuthenticated = () => user() !== null;
+
+    return <AuthContext value={{
+        user,
+        isAuthenticated,
+        login,
+        logout,
+    }}>{props.children}</AuthContext>
 }
 
 export function useAuth() {
