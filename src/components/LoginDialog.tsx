@@ -14,7 +14,7 @@ export function LoginDialog() {
             <h3 class="font-bold text-2xl">登入</h3>
             <p class="py-2">登入系統以進行更多操作</p>
             <div class="flex flex-col w-fill space-y-3">
-              <input type="email" placeholder="Email..." class="input w-full" />
+              <input type="text" placeholder="Email..." class="input w-full" />
               <input
                 type="password"
                 placeholder="Password..."
