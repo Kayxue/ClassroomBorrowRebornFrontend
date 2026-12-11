@@ -41,6 +41,12 @@ declare module "virtual:file-routes" {
       $$route: FileRouteEagerRef<Pick<typeof import("./src/routes/[...404]"), Extract<"route", keyof typeof import("./src/routes/[...404]")>>>;
     },
     {
+      path: "/classroom/:id";
+      page: true;
+      $component: FileRouteLazyRef<Pick<typeof import("./src/routes/classroom/[id]"), Extract<"default", keyof typeof import("./src/routes/classroom/[id]")>>>;
+      $$route?: undefined;
+    },
+    {
       path: "/classroom/";
       page: true;
       $component: FileRouteLazyRef<Pick<typeof import("./src/routes/classroom/index"), Extract<"default", keyof typeof import("./src/routes/classroom/index")>>>;
@@ -50,6 +56,12 @@ declare module "virtual:file-routes" {
       path: "/";
       page: true;
       $component: FileRouteLazyRef<Pick<typeof import("./src/routes/index"), Extract<"default", keyof typeof import("./src/routes/index")>>>;
+      $$route?: undefined;
+    },
+    {
+      path: "/user/:id";
+      page: true;
+      $component: FileRouteLazyRef<Pick<typeof import("./src/routes/user/[id]"), Extract<"default", keyof typeof import("./src/routes/user/[id]")>>>;
       $$route?: undefined;
     },
     {
@@ -88,10 +100,26 @@ declare module "virtual:file-routes" {
       children?: undefined;
     },
     {
+      path: "/user/:id";
+      id: "/user/:id";
+      page: true;
+      $component: FileRouteLazyRef<Pick<typeof import("./src/routes/user/[id]"), Extract<"default", keyof typeof import("./src/routes/user/[id]")>>>;
+      $$route?: undefined;
+      children?: undefined;
+    },
+    {
       path: "/classroom/";
       id: "/classroom/";
       page: true;
       $component: FileRouteLazyRef<Pick<typeof import("./src/routes/classroom/index"), Extract<"default", keyof typeof import("./src/routes/classroom/index")>>>;
+      $$route?: undefined;
+      children?: undefined;
+    },
+    {
+      path: "/classroom/:id";
+      id: "/classroom/:id";
+      page: true;
+      $component: FileRouteLazyRef<Pick<typeof import("./src/routes/classroom/[id]"), Extract<"default", keyof typeof import("./src/routes/classroom/[id]")>>>;
       $$route?: undefined;
       children?: undefined;
     }

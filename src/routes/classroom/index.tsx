@@ -1,6 +1,6 @@
 import { Title } from "@solidjs/meta";
 
-export default function Classroom() {
+export default function ClassroomList() {
   return (
     <main>
       <Title>教室列表－教室借用系統</Title>
