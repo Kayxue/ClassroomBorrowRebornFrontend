@@ -12,10 +12,14 @@ export default function App() {
       {(props) => (
         <AuthProvider>
           <Title>教室借用系統</Title>
-          <Navbar />
-          <Loading>
-            {props.children}
-          </Loading>
+          <div class="flex min-h-dvh flex-col">
+            <Navbar />
+            <div class="flex flex-1 flex-col">
+              <Loading>
+                {props.children}
+              </Loading>
+            </div>
+          </div>
           <LoginDialog />
         </AuthProvider>
       )}
