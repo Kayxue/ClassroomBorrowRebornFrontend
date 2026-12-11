@@ -11,13 +11,6 @@ export function LoginDialog() {
             <h3 class="font-bold text-2xl">登入中...</h3>
           </Match>
           <Match when={!isSigningIn()}>
-            <form method="dialog">
-              {/* if there is a button in form, it will close the modal */}
-              <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2">
-                ✕
-              </button>
-            </form>
-
             <h3 class="font-bold text-2xl">登入</h3>
             <p class="py-2">登入系統以進行更多操作</p>
             <div class="flex flex-col w-fill space-y-3">
