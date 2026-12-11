@@ -1,11 +1,9 @@
 import { Loading, Show } from "solid-js";
 import { useAuth } from "../Contexts/AuthContext"
-import { useLocation } from "@solidjs/router";
 import { paths } from "../router";
 
 export function Navbar() {
     const auth = useAuth();
-    const location = useLocation()
 
     return (
         <div class="navbar bg-base-100 shadow-sm">

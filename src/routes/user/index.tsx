@@ -1,3 +1,10 @@
-export default function User(){
-    return (<h1>User page</h1>)
+import { Title } from "@solidjs/meta"
+
+export default function User() {
+  return (
+    <main>
+      <Title>成員列表－教室借用系統</Title>
+      <h1>User page</h1>
+    </main>
+  );
 }

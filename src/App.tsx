@@ -13,7 +13,7 @@ export default function App() {
         <AuthProvider>
           <Title>教室借用系統</Title>
           <Navbar />
-          <Loading fallback={<main class="px-4 py-12">Loading…</main>}>
+          <Loading>
             {props.children}
           </Loading>
           <LoginDialog />
