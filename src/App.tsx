@@ -4,6 +4,7 @@ import { paths, Router } from './router';
 import './App.css';
 import { AuthProvider } from './Contexts/AuthContext';
 import { Navbar } from './components/Navbar';
+import { LoginDialog } from './components/LoginDialog';
 
 export default function App() {
   return (
@@ -15,6 +16,7 @@ export default function App() {
           <Loading fallback={<main class="px-4 py-12">Loading…</main>}>
             {props.children}
           </Loading>
+          <LoginDialog />
         </AuthProvider>
       )}
     </Router>

@@ -11,10 +11,11 @@ const AuthContext = createContext<AuthContextType>()
 
 export function AuthProvider(props: ParentProps) {
     const session = createMemo(async () => {
-        const response = await fetch("", { credentials: "include" });
-        if (!response.ok) return null;
+        // const response = await fetch("", { credentials: "include" });
+        // if (!response.ok) return null;
 
-        const data = await response.json();
+        // const data = await response.json();
+        const data = null
         return data;
     })
 

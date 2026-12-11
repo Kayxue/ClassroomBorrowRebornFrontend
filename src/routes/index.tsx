@@ -14,7 +14,7 @@ export default function Home() {
         <p class="text-neutral-500 max-w-lg mx-auto my-2 text-base text-center relative z-10">
           歡迎來到教室借用系統，請敬請的使用吧！！！
         </p>
-        <Switch fallback={<a class="btn btn-success">登入</a>}>
+        <Switch fallback={<button class="btn btn-success" onClick={() => document.getElementById("login_dialog").showModal()}>登入</button>}>
           <Match when={auth.isAuthenticated()}>
             <div class="flex space-x-3">
               <a class="btn btn-primary">教室列表</a>
