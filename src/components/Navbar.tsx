@@ -6,7 +6,7 @@ export function Navbar() {
     const auth = useAuth();
 
     return (
-        <div class="navbar bg-base-100 shadow-sm">
+        <div class="navbar bg-base-100 shadow-sm sticky top-0">
             <div class="navbar-start ml-2 space-x-2">
                 <a class="text-xl" href={paths()}>
                     教室借用系統
